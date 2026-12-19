@@ -1,0 +1,7 @@
+{
+ "version": "1.0.0",
+ "sha256": "b75a2368a0568fe216edff97aa4d6e1128b5b49c5bfcd281e17c98c334bbd7d8",
+ "sig": "t03qHzwtoTpltguvuuC82GU8m6wx7SZh/MJIdY7UAvzvPlAP94e16X4+LDKYLlk7AFqnwwblqDEd92x8muSABw==",
+ "notes": "Primeira versão para computador.",
+ "minShell": "1.0.0"
+}
