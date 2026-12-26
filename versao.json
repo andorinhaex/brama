@@ -1,8 +1,8 @@
 {
- "version": "1.1.0",
- "sha256": "8e7a38ee51d4d71ebdaf7eff3b076daad54c82923982d620a5d5199e28473092",
- "sig": "J6xnraWsIyxYzHQVHHmfawtPCFCOs4FMuniC/YpzRWh80KsCQCS78pnLvfVYmsVcYHlc8va7eDntit/hyWzRCQ==",
- "notes": "Menu de gráficos completo, jogo mais leve, sem clarão no cano ao entrar e sem objetos atrás do menu de pausa. Caçar em grupo na rede local ou pelo Radmin VPN (precisa do Castrum 1.1).",
+ "version": "1.1.1",
+ "sha256": "86b8d02d48660b9d68bf135ceb0793552cc22e1696ba6d1b9d677631ad27beb3",
+ "sig": "OAz8WfUxdX+phrX0iKrF9aRGBBSLdnKebalUxcIeNRqT9qeR7c49FsETubaIdEBwYHdSxddiPB6PMKvMQEI4DQ==",
+ "notes": "Menu principal arrumado: Jogar (caçar sozinho, em grupo e o tutorial), Mochila e armas, Revista, Caderno de caça (troféus e animais) e Definições (gráficos, rato e teclas).",
  "minShell": "1.0.0",
- "size": 3789454
+ "size": 3792242
 }

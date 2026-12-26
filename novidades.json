@@ -1,5 +1,12 @@
 [
  {
+  "version": "1.1.1",
+  "date": "2026-12-26",
+  "title": "Menu arrumado",
+  "resumo": "O menu principal ficou mais curto e arrumado por grupos. Em Jogar estão Caçar sozinho, Caçar em grupo e Aprender a jogar; no Caderno de caça estão os Troféus e os Animais; e nas Definições estão os Gráficos e o rato, as teclas e os créditos. O Voltar e a tecla Esc levam ao grupo de onde vieste.",
+  "fotos": []
+ },
+ {
   "version": "1.1.0",
   "date": "2026-12-26",
   "title": "Gráficos e caçar em grupo",

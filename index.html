@@ -68,7 +68,7 @@ h1{font:400 clamp(52px,9vw,84px)/1 "Young Serif",Georgia,serif;margin:0}
 .mjnome{position:absolute;left:0;top:0;font:600 14px/1 Figtree,sans-serif;color:#fff8ec;background:rgba(20,18,12,.55);padding:4px 8px;border-radius:5px;white-space:nowrap;text-shadow:0 1px 2px #000}
 .mjnome::after{content:attr(data-d);margin-left:6px;font-weight:400;color:rgba(255,248,236,.7)}
 body:not(.jogo) #mjtags,#menu:not([hidden])~#mjtags{display:none}
-body.pausa #hud{display:none}.pn>header{display:flex;align-items:center;gap:12px}.pn h2{font:400 32px/1.1 "Young Serif",Georgia,serif;margin:0;flex:1}.pn .lista{display:flex;flex-direction:column;gap:2px}.pn .lista .mb{font-size:22px}.opc{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}.opc input{width:20px;height:20px;accent-color:var(--hot)}.pn .go{align-self:flex-start}@media(max-width:860px){#menu .in{grid-template-columns:1fr;gap:22px;padding:24px}#menu .in:has(.pn:not([hidden])) .col nav,#menu .in:has(.pn:not([hidden])) .tit .sub{display:none}.pn{max-height:none}}#carga{position:fixed;inset:0;z-index:9000;background:#16140d;transition:opacity .3s}#carga.sai{opacity:0}#carga img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55)}#carga>div{position:absolute;left:44px;bottom:48px;max-width:560px}#carga h2{font:400 42px/1.1 "Young Serif",Georgia,serif;margin:0 0 8px}#carga p{margin:0 0 16px;color:var(--dim)}#carga i{display:block;width:260px;height:4px;border-radius:2px;background:rgba(255,248,236,.2);overflow:hidden;position:relative}#carga i::after{content:'';position:absolute;inset:0;width:40%;background:var(--hot);animation:cargaA 1.1s ease-in-out infinite}@keyframes cargaA{from{transform:translateX(-100%)}to{transform:translateX(260%)}}#tut{position:fixed;left:50%;top:58px;transform:translateX(-50%);z-index:6;width:min(520px,calc(100% - 32px));background:rgba(20,18,12,.82);border:1px solid rgba(255,248,236,.2);border-left:4px solid var(--hot);border-radius:8px;padding:12px 16px 12px 14px;pointer-events:none}#tut small{display:block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#ffc9a8}#tut h3{margin:2px 0 4px;font:400 23px/1.15 "Young Serif",Georgia,serif}#tut p{margin:0;font-size:16px;color:var(--dim)}#tut span{display:block;margin-top:6px;font-size:13px;color:rgba(255,248,236,.6)}#tut.feito{border-left-color:#7fd36b}#tut.feito h3::after{content:'  ✓';color:#7fd36b}@media(prefers-reduced-motion:reduce){#capa .fotos img.on{animation:none}#carga i::after{animation:none;width:100%}}#trilho{position:fixed;inset:0;z-index:22;background:#15171a;padding:22px 28px;overflow:auto}#trilho header{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:18px}#trilho h2,#parede h2{font:400 34px/1.1 "Young Serif",Georgia,serif;margin:0 0 4px}#trilho p,#parede p{margin:0;color:var(--dim);max-width:70ch}#trg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:18px}#trg figure{margin:0}#trg img{display:block;width:100%;height:auto;background:#000}#trg figcaption{padding:8px 0 0;font-weight:600}#parede{position:fixed;left:0;right:0;bottom:0;z-index:22;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:26px 28px 20px;background:linear-gradient(transparent,rgba(20,14,8,.92) 38%)}#parede .go{align-self:center}
+body.pausa #hud{display:none}.sub .lista{gap:4px}.sub .lista .mb{display:flex;flex-direction:column;gap:3px;padding:12px 16px;border-radius:0 8px 8px 0}.sub .lista .mb b{font:400 24px/1.15 "Young Serif",Georgia,serif}.sub .lista .mb small{font:400 14.5px/1.35 Figtree,sans-serif;color:var(--dim)}.pn>header{display:flex;align-items:center;gap:12px}.pn h2{font:400 32px/1.1 "Young Serif",Georgia,serif;margin:0;flex:1}.pn .lista{display:flex;flex-direction:column;gap:2px}.pn .lista .mb{font-size:22px}.opc{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}.opc input{width:20px;height:20px;accent-color:var(--hot)}.pn .go{align-self:flex-start}@media(max-width:860px){#menu .in{grid-template-columns:1fr;gap:22px;padding:24px}#menu .in:has(.pn:not([hidden])) .col nav,#menu .in:has(.pn:not([hidden])) .tit .sub{display:none}.pn{max-height:none}}#carga{position:fixed;inset:0;z-index:9000;background:#16140d;transition:opacity .3s}#carga.sai{opacity:0}#carga img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55)}#carga>div{position:absolute;left:44px;bottom:48px;max-width:560px}#carga h2{font:400 42px/1.1 "Young Serif",Georgia,serif;margin:0 0 8px}#carga p{margin:0 0 16px;color:var(--dim)}#carga i{display:block;width:260px;height:4px;border-radius:2px;background:rgba(255,248,236,.2);overflow:hidden;position:relative}#carga i::after{content:'';position:absolute;inset:0;width:40%;background:var(--hot);animation:cargaA 1.1s ease-in-out infinite}@keyframes cargaA{from{transform:translateX(-100%)}to{transform:translateX(260%)}}#tut{position:fixed;left:50%;top:58px;transform:translateX(-50%);z-index:6;width:min(520px,calc(100% - 32px));background:rgba(20,18,12,.82);border:1px solid rgba(255,248,236,.2);border-left:4px solid var(--hot);border-radius:8px;padding:12px 16px 12px 14px;pointer-events:none}#tut small{display:block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#ffc9a8}#tut h3{margin:2px 0 4px;font:400 23px/1.15 "Young Serif",Georgia,serif}#tut p{margin:0;font-size:16px;color:var(--dim)}#tut span{display:block;margin-top:6px;font-size:13px;color:rgba(255,248,236,.6)}#tut.feito{border-left-color:#7fd36b}#tut.feito h3::after{content:'  ✓';color:#7fd36b}@media(prefers-reduced-motion:reduce){#capa .fotos img.on{animation:none}#carga i::after{animation:none;width:100%}}#trilho{position:fixed;inset:0;z-index:22;background:#15171a;padding:22px 28px;overflow:auto}#trilho header{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:18px}#trilho h2,#parede h2{font:400 34px/1.1 "Young Serif",Georgia,serif;margin:0 0 4px}#trilho p,#parede p{margin:0;color:var(--dim);max-width:70ch}#trg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:18px}#trg figure{margin:0}#trg img{display:block;width:100%;height:auto;background:#000}#trg figcaption{padding:8px 0 0;font-weight:600}#parede{position:fixed;left:0;right:0;bottom:0;z-index:22;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:26px 28px 20px;background:linear-gradient(transparent,rgba(20,14,8,.92) 38%)}#parede .go{align-self:center}
 #v3{position:fixed;left:0;right:0;bottom:0;z-index:22;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 28px;background:linear-gradient(transparent,rgba(28,26,18,.88) 45%)}#v3 h2{font:400 34px/1.1 "Young Serif",Georgia,serif;margin:0 0 4px}#v3 p{margin:0;color:var(--dim);max-width:60ch}#v3 .go{align-self:center;flex:none}
 @media(max-width:859px){.mesa{position:relative;padding:0 0 20px}.vira{position:absolute;bottom:0;z-index:5;width:52px;height:52px;font-size:34px;background:#211c14}.vira:hover{background:#b3361a}#rant{left:calc(50% - 60px)}#rseg{right:calc(50% - 60px)}#v3{flex-wrap:wrap}}
 #galeria dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}#galeria dt{font-weight:700}#galeria dd{margin:0;color:var(--dim)}#galeria h3{font:400 40px/1.05 "Young Serif",Georgia,serif;margin:6px 0 0}#bc{font-style:italic}
@@ -90,19 +90,37 @@ fieldset input:focus-visible+span{outline:3px solid #fff}
   <div class="col">
     <header class="tit"><h1>Brama</h1><p class="sub">Caça na Serra da Lousã e em Coruche</p></header>
     <nav id="mnav" aria-label="Menu principal">
-      <button type="button" class="mb pri" id="bcaca" aria-controls="pcaca">Caçar</button>
-      <button type="button" class="mb" id="bmulti" aria-controls="pmulti" hidden>Caçar em grupo</button>
-      <button type="button" class="mb" id="btut">Aprender a jogar</button>
-      <button type="button" class="mb" id="abrel">Revista</button>
+      <button type="button" class="mb pri" id="bjogar" aria-controls="pjogar">Jogar</button>
       <button type="button" class="mb" id="abrem">Mochila e armas</button>
-      <button type="button" class="mb" id="abreg">Animais</button>
-      <button type="button" class="mb" id="btrof" aria-controls="ptrof">Troféus</button>
-      <button type="button" class="mb" id="bgraf" aria-controls="pgraf">Gráficos</button>
-      <button type="button" class="mb" id="bdef" aria-controls="pdef">Definições</button>
+      <button type="button" class="mb" id="abrel">Revista</button>
+      <button type="button" class="mb" id="bcad" aria-controls="pcad">Caderno de caça</button>
+      <button type="button" class="mb" id="bdefs" aria-controls="pdefs">Definições</button>
       <button type="button" class="mb" id="msai" hidden>Sair do jogo</button>
     </nav>
     <p id="vers"></p>
   </div>
+  <section class="pn sub" id="pjogar" hidden aria-label="Jogar">
+    <header><h2>Jogar</h2><button type="button" class="volta sec">Voltar</button></header>
+    <div class="lista">
+      <button type="button" class="mb" id="bcaca" aria-controls="pcaca"><b>Caçar sozinho</b><small>Escolhe o mapa, a hora do dia e o tempo.</small></button>
+      <button type="button" class="mb" id="bmulti" aria-controls="pmulti" hidden><b>Caçar em grupo</b><small>Com outros caçadores, na mesma rede ou pelo Radmin VPN.</small></button>
+      <button type="button" class="mb" id="btut"><b>Aprender a jogar</b><small>O tutorial, passo a passo, na Serra da Lousã.</small></button>
+    </div>
+  </section>
+  <section class="pn sub" id="pcad" hidden aria-label="Caderno de caça">
+    <header><h2>Caderno de caça</h2><button type="button" class="volta sec">Voltar</button></header>
+    <div class="lista">
+      <button type="button" class="mb" id="btrof" aria-controls="ptrof"><b>Troféus</b><small>A parede, a sala e o álbum de fotografias.</small></button>
+      <button type="button" class="mb" id="abreg"><b>Animais</b><small>Todos os animais do jogo, em 3D, e onde vivem.</small></button>
+    </div>
+  </section>
+  <section class="pn sub" id="pdefs" hidden aria-label="Definições">
+    <header><h2>Definições</h2><button type="button" class="volta sec">Voltar</button></header>
+    <div class="lista">
+      <button type="button" class="mb" id="bgraf" aria-controls="pgraf"><b>Gráficos</b><small>Resolução, sombras, distância, imagens por segundo e mais.</small></button>
+      <button type="button" class="mb" id="bdef" aria-controls="pdef"><b>Rato, teclas e créditos</b><small>Sensibilidade do rato, a lista das teclas e quem fez os sons.</small></button>
+    </div>
+  </section>
   <section class="pn" id="pcaca" hidden aria-label="Caçada">
     <header><h2>Caçada</h2><button type="button" class="volta sec">Voltar</button></header>
     <p id="mjinfo" hidden></p><p id="intro">Serra da Lousã, outono. Começas na estrada. Há poucos animais e nunca estão no mesmo sítio. Anda devagar, contra o vento, e para muitas vezes.</p>
@@ -170,7 +188,7 @@ fieldset input:focus-visible+span{outline:3px solid #fff}
     <button type="button" class="sec" id="mjsair" hidden>Sair da caçada em grupo</button>
   </section>
   <section class="pn" id="pdef" hidden aria-label="Definições">
-    <header><h2>Definições</h2><button type="button" class="volta sec">Voltar</button></header>
+    <header><h2>Rato, teclas e créditos</h2><button type="button" class="volta sec">Voltar</button></header>
     <label class="sens" for="sens">Sensibilidade do rato <input type="range" id="sens" min="0.3" max="2.5" step="0.1" value="1"></label>
     <label class="opc"><input type="checkbox" id="chuvaop" checked><span>Chuva no menu principal</span></label>
     <details class="tec"><summary>Teclas</summary><dl class="keys">
@@ -2425,7 +2443,7 @@ function pintaAlb(){const L=albumL();$('aln').textContent=L.length?`${L.length} 
 $('alg').onclick=e=>{const b=e.target.closest('button');if(!b)return;const L=albumL();if(b.dataset.g!=null){const f=L[+b.dataset.g];window.bramaPC?.guardaFoto(f.u,f.n).then(n=>{b.textContent=n?'Guardada':'Não deu'});return}if(b.dataset.x!=null){if(b.textContent==='Apagar'){b.textContent='Apagar mesmo?';return}L.splice(+b.dataset.x,1);try{localStorage.bramaFotos=JSON.stringify(L)}catch{}pintaAlb()}else b.closest('figure').classList.toggle('gr')};
 $('relfo').onclick=()=>{const d=relD;fechaEcra();setTimeout(()=>abreFoto(d),0)};$('relemp').onclick=()=>{const p=relD?.colhido?.peca;if(p&&empalha(p)){$('relemp').disabled=true;$('relemp').textContent='Já está na sala dos empalhados'}};$('abres').onclick=abreSala;$('abrea').onclick=abreAlbum;
 /* ---------- Versão de computador: atualizações, ecrã inteiro, passar o progresso ---------- */
-const VERSAO='1.1.0',PCB=window.bramaPC||null;$('vers').textContent='Brama '+VERSAO;addEventListener('pagehide',()=>{if(PF)guarda_()});
+const VERSAO='1.1.1',PCB=window.bramaPC||null;$('vers').textContent='Brama '+VERSAO;addEventListener('pagehide',()=>{if(PF)guarda_()});
 // Esc no programa: solta o rato, fecha o ecrã aberto ou volta à caçada
 window.bramaEsc=()=>{if(document.pointerLockElement){document.exitPointerLock();return}if(S.on){pause();return}if(S.started&&!ecra&&!VT.on&&!$('menu').hidden){play();return}(document.activeElement||document.body).dispatchEvent(new KeyboardEvent('keydown',{code:'Escape',key:'Escape',bubbles:true,cancelable:true}))};
 function codProg(){guarda_();const b=new TextEncoder().encode(JSON.stringify(PF));let s='';for(const c of b)s+=String.fromCharCode(c);return'BRAMA1.'+btoa(s)}
@@ -2486,7 +2504,7 @@ let capaI=0;setInterval(()=>{if(S.started||$('menu').hidden)return;const l=$('ca
 function painel(id){for(const p of document.querySelectorAll('#menu .pn'))p.hidden=p.id!==id;for(const b of document.querySelectorAll('#mnav [aria-controls]'))b.setAttribute('aria-expanded',b.getAttribute('aria-controls')===id)}
 $('bcaca').onclick=()=>{painel($('pcaca').hidden?'pcaca':null);if(!$('pcaca').hidden)$('go').focus({preventScroll:true})};$('btrof').onclick=()=>painel($('ptrof').hidden?'ptrof':null);$('bdef').onclick=()=>painel($('pdef').hidden?'pdef':null);
 document.querySelectorAll('#menu .volta').forEach(b=>{const id=b.closest('.pn').id,a=document.querySelector(`#mnav [aria-controls=${id}]`);b.onclick=()=>{painel(null);a?.focus()}});
-$('menu').addEventListener('keydown',e=>{if(e.code==='Escape'&&document.querySelector('#menu .pn:not([hidden])')&&!S.started){e.preventDefault();painel(null)}});
+addEventListener('keydown',e=>{if(e.code!=='Escape'||$('menu').hidden||ecra)return;const o=document.querySelector('#menu .pn:not([hidden])');if(o&&(!S.started||PAI[o.id]&&o.id!=='pcaca')){e.preventDefault();e.stopImmediatePropagation();volta(o.id)}},true);
 if(window.bramaPC){$('msai').hidden=false;$('msai').onclick=()=>{guarda_();PCB.sair()}}
 // chuva: gotas no ecrã e o som, enquanto o menu está à frente
 const CHM={on:0,g:null,c:$('chuvaM'),gotas:[],t:0};let chuvaPref=1;try{chuvaPref=localStorage.bramaChuvaM!=='0'}catch{}$('chuvaop').checked=chuvaPref;
@@ -2742,6 +2760,13 @@ $('mjfw').onclick=async()=>{const r=await MJ.net.firewallAllow();$('mjfw').hidde
 mjMostra();
 // para os testes
 window.bramaMJ={MJ,morre:d=>(d.ult||={dist:50,mu:308,nome:'teste'},d.t0??=S.t,d.x0||=[d.x,d.z],morre(d,{p:V(d.x,d.y+.5,d.z),d:V(0,0,1),f:1})),tira:d=>tiraBicho(d),get deer(){return deer}};
+/* ---------- Menu principal em grupos: cada painel sabe de que grupo é ---------- */
+const PAI={pcaca:'pjogar',pmulti:'pjogar',ptrof:'pcad',pgraf:'pdefs',pdef:'pdefs'};
+const BOTAO={pcaca:'bcaca',pmulti:'bmulti',ptrof:'btrof',pgraf:'bgraf',pdef:'bdef',pjogar:'bjogar',pcad:'bcad',pdefs:'bdefs'};
+{const p0=painel;painel=function(id){p0(id);const pai=PAI[id];for(const b of document.querySelectorAll('#mnav [aria-controls]')){const a=b.getAttribute('aria-controls');b.setAttribute('aria-expanded',a===id||a===pai)}}}
+function volta(id){const pai=PAI[id];painel(pai||null);$(pai?BOTAO[id]:BOTAO[id]||'bjogar')?.focus({preventScroll:true})}
+document.querySelectorAll('#menu .volta').forEach(b=>{const id=b.closest('.pn').id;b.onclick=()=>volta(id)});
+for(const [b,p] of[['bjogar','pjogar'],['bcad','pcad'],['bdefs','pdefs']])$(b).onclick=()=>{painel($(p).hidden?p:null);if(!$(p).hidden)$(p).querySelector('.lista .mb:not([hidden])')?.focus({preventScroll:true})};
 /* ---------- Arranque ---------- */
 let mapa='';
 function loadMap(id){
