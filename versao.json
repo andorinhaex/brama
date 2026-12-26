@@ -1,8 +1,8 @@
 {
- "version": "1.0.3",
- "sha256": "ea00ad3eaa288f758a3aac8e89745ddbd612d2d8f5fb57b47b7f1088ea9a2881",
- "sig": "85t1gdx+jKhuNQIIdsZ/ILPAOKl/qFhb0mkVicyaJgzyyZCemhzKZzsFRXRyEkE5YoMNVbpDjki+CYJX8XPJCQ==",
- "notes": "Menu sem som de chuva; o rato volta a esconder-se quando regressas ao jogo; sem ecrãs vazios ao entrar no mundo; o veado está na estrada quando o tutorial começa; imagem mais nítida.",
+ "version": "1.1.0",
+ "sha256": "8e7a38ee51d4d71ebdaf7eff3b076daad54c82923982d620a5d5199e28473092",
+ "sig": "J6xnraWsIyxYzHQVHHmfawtPCFCOs4FMuniC/YpzRWh80KsCQCS78pnLvfVYmsVcYHlc8va7eDntit/hyWzRCQ==",
+ "notes": "Menu de gráficos completo, jogo mais leve, sem clarão no cano ao entrar e sem objetos atrás do menu de pausa. Caçar em grupo na rede local ou pelo Radmin VPN (precisa do Castrum 1.1).",
  "minShell": "1.0.0",
- "size": 3761010
+ "size": 3789454
 }

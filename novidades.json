@@ -1,5 +1,12 @@
 [
  {
+  "version": "1.1.0",
+  "date": "2026-12-26",
+  "title": "Gráficos e caçar em grupo",
+  "resumo": "Há um menu de Gráficos novo, com predefinições (Baixa, Média, Alta, Ultra) e escolhas para a resolução, o limite de imagens por segundo, as sombras, a distância da vegetação, o pormenor ao longe, a nitidez das texturas, a suavização das arestas, o campo de visão e o brilho. O jogo está mais leve: a sombra do sol já não se redesenha em todas as imagens quando o jogo anda depressa. Ao entrar no mundo deixou de aparecer um clarão na ponta do cano, e o menu de pausa já não mostra objetos no canto. E agora pode-se caçar em grupo, na mesma rede ou pelo Radmin VPN, como na Blocúria: com o Castrum 1.1, aparece Caçar em grupo no menu.",
+  "fotos": []
+ },
+ {
   "version": "1.0.3",
   "date": "2026-12-26",
   "title": "Rato, carregamento e nitidez",
