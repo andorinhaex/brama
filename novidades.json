@@ -1,5 +1,12 @@
 [
  {
+  "version": "1.0.3",
+  "date": "2026-12-26",
+  "title": "Rato, carregamento e nitidez",
+  "resumo": "O menu já não tem som de chuva. Se saíres do jogo e voltares, o rato volta a esconder-se. Ao entrar no mundo, o ecrã de carregamento fica até tudo estar desenhado, sem ecrãs vazios. No tutorial, o veado está na estrada. E a imagem já não perde resolução enquanto o mapa carrega.",
+  "fotos": []
+ },
+ {
   "version": "1.0.2",
   "date": "2026-12-25",
   "title": "Sons gravados",

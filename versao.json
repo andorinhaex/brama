@@ -1,8 +1,8 @@
 {
- "version": "1.0.2",
- "sha256": "0ad307bd96f905cc01eaff5866bbc7312ffd387fea787bdac06a17b3d7512325",
- "sig": "7wFzFwfz/vKzp0CoVrOA9oUy1+zc9cIcNmGFnxm30IRBke511Zq47Qs3fdwGjnHJqnd9bAB0ji6Nm6K9uAO/DA==",
- "notes": "Sons gravados de verdade: tiros e mecanismos de cada arma, vozes dos animais, vento, ribeiro, chuva e passarada. Inclui também tudo da 1.0.1: menu novo, tutorial, marcar animais com E, agachar e deitar, caçadeiras corrigidas.",
+ "version": "1.0.3",
+ "sha256": "ea00ad3eaa288f758a3aac8e89745ddbd612d2d8f5fb57b47b7f1088ea9a2881",
+ "sig": "85t1gdx+jKhuNQIIdsZ/ILPAOKl/qFhb0mkVicyaJgzyyZCemhzKZzsFRXRyEkE5YoMNVbpDjki+CYJX8XPJCQ==",
+ "notes": "Menu sem som de chuva; o rato volta a esconder-se quando regressas ao jogo; sem ecrãs vazios ao entrar no mundo; o veado está na estrada quando o tutorial começa; imagem mais nítida.",
  "minShell": "1.0.0",
- "size": 3758989
+ "size": 3761010
 }
