@@ -1,0 +1,36 @@
+[
+ {
+  "version": "1.0.2",
+  "date": "2026-12-25",
+  "title": "Sons gravados",
+  "resumo": "Os tiros, os ferrolhos, as alavancas e os cartuchos são gravações reais de cada arma; o veado brama, o corço ladra, o javali grunhe e os patos grasnam com gravações; o vento, o ribeiro, a chuva e a passarada também são gravados. De noite ouve-se o mocho.",
+  "fotos": []
+ },
+ {
+  "version": "1.0.1",
+  "date": "2026-12-24",
+  "title": "Menu novo, tutorial, marcar animais e deitar",
+  "resumo": "Menu principal com fotografias e chuva, um tutorial para aprender a jogar, a tecla E marca o animal avistado, os animais chamam e aparece de onde veio a voz, e já te podes deitar para não seres visto.",
+  "fotos": [
+   {
+    "titulo": "O menu novo",
+    "agora": "menu.jpg"
+   },
+   {
+    "titulo": "Animal marcado com E",
+    "agora": "marcar.jpg"
+   },
+   {
+    "titulo": "A dobra da caçadeira, corrigida",
+    "agora": "cacadeira.jpg"
+   }
+  ]
+ },
+ {
+  "version": "1.0.0",
+  "date": "2026-12-19",
+  "title": "Classes, variantes raras e relatório",
+  "resumo": "Cada animal tem a sua classe, há pelagens raras e o relatório mostra por onde passou o tiro.",
+  "fotos": []
+ }
+]

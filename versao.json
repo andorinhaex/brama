@@ -1,7 +1,8 @@
 {
- "version": "1.0.0",
- "sha256": "b75a2368a0568fe216edff97aa4d6e1128b5b49c5bfcd281e17c98c334bbd7d8",
- "sig": "t03qHzwtoTpltguvuuC82GU8m6wx7SZh/MJIdY7UAvzvPlAP94e16X4+LDKYLlk7AFqnwwblqDEd92x8muSABw==",
- "notes": "Primeira versão para computador.",
- "minShell": "1.0.0"
+ "version": "1.0.2",
+ "sha256": "0ad307bd96f905cc01eaff5866bbc7312ffd387fea787bdac06a17b3d7512325",
+ "sig": "7wFzFwfz/vKzp0CoVrOA9oUy1+zc9cIcNmGFnxm30IRBke511Zq47Qs3fdwGjnHJqnd9bAB0ji6Nm6K9uAO/DA==",
+ "notes": "Sons gravados de verdade: tiros e mecanismos de cada arma, vozes dos animais, vento, ribeiro, chuva e passarada. Inclui também tudo da 1.0.1: menu novo, tutorial, marcar animais com E, agachar e deitar, caçadeiras corrigidas.",
+ "minShell": "1.0.0",
+ "size": 3758989
 }

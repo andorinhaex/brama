@@ -1,0 +1,94 @@
+Sons do Brama
+=============
+
+Desde a versão 1.0.2, o Brama usa gravações reais em vez dos sons feitos por
+código. Estão todos dentro do index.html (em Opus, base64) e, se algum não
+abrir, o jogo volta a usar o som antigo para essa coisa.
+
+Os sons foram cortados, normalizados, por vezes afinados (mais graves ou mais
+agudos) e misturados para o jogo.
+
+
+ARMAS — Free Firearm Sound Library, de Ben Jaszczak
+  https://github.com/buddingmonkey/FreeFirearmsSFXLibrary
+  Licença: CC0 1.0 (domínio público)
+
+  Carabina .308 ........... Tikka T3 (.30-06): tiro (atrás do atirador), ferrolho
+                            para cima, atrás, à frente, bala na câmara, gatilho em seco,
+                            patilha de segurança
+  Justaposta cal. 12 ...... Charles Daly cal. 12: tiro, destrancar, cartucho, fechar, seco
+  Sobreposta cal. 12 ...... Benelli Nova cal. 12: tiro, destrancar, cartucho, fechar, seco
+  Semiautomática cal. 12 .. Winchester Model 12: tiro, cartucho, fechar, seco
+  Alavanca .30-30 ......... Marlin 336 (.30-30): tiro, alavanca em baixo e em cima, bala, seco
+  (A besta continua com o som feito por código.)
+
+
+ANIMAIS E NATUREZA — pacote «sounds» do Minetest, de AntumDeluge
+  https://github.com/AntumMT/mod-sounds  (lista das fontes em sources.md)
+  Todos os que se seguem têm licença CC0 1.0:
+
+  lion_bellow ...... felix.blume ........ bramido do veado (afinado mais grave)
+  dog_bark ......... ivolipa ............ ladrido do corço (afinado mais grave)
+  lamb ............. swiftoid ........... balido da cerva
+  goat_bleat ....... Stephan ............ balido da cerva
+  duck_quack_02 .... DrMaysta ........... pato e pata
+  pigeon ........... JavierSerrat ....... pombo-torcaz
+  quail ............ PrincessGrace ...... codorniz
+  bird_01..03 ...... Jc Guan ............ tordo, passarada, chilreio
+  owl_hoot ......... Anthousai .......... mocho de noite
+  pig_squeal ....... MediaCollege.com ... guincho do javali ferido
+  horse_snort_02 ... 0_ciz .............. bufido de alarme do veado (afinado mais agudo)
+  rain_medium ...... klangfabrik ........ chuva no jogo e no menu
+
+
+ÁGUA — pacote «40 CC0 water splash slime SFX» (OpenGameArt), reunido em
+  https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+  Licença: CC0 1.0 — salpicos ao andar na água
+
+
+0 A.D. — Copyright (C) 2009 Wildfire Games, https://www.wildfiregames.com/
+  https://github.com/0ad/0ad  (binaries/data/mods/public/audio)
+  Licença: Creative Commons Atribuição-CompartilhaIgual 3.0 (CC BY-SA 3.0)
+  https://creativecommons.org/licenses/by-sa/3.0/
+
+  cattle_06 ............ bramido grave do veado (afinado mais grave)
+  pig_10, pig_12 ....... grunhidos do javali (afinados mais graves)
+  fleshimp_10..12 ...... bala na carne
+  wind_11 .............. vento (laço de 32 s)
+  river_slow_21 ........ ribeiro (laço de 20 s)
+  day_temperate_11 ..... passarada de dia
+
+  Como pede a licença, estes sons, tal como foram alterados para o Brama,
+  ficam também com a licença CC BY-SA 3.0. (O resto do jogo não muda de licença.)
+
+
+ANIMALIA — mod do Minetest, Copyright (c) 2022 ElCeejo
+  https://github.com/ElCeejo/animalia
+  Licença MIT:
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+  animalia_reindeer.1, .2 ... roncos do veado depois do bramido
+  animalia_pig.2 ............ grunhido do javali
+  animalia_chicken .......... cacarejo da perdiz (afinado mais agudo)
+
+
+AINDA FEITOS POR CÓDIGO (não encontrei gravações livres que servissem):
+  raposa, coelho e lebre, narceja, galinhola, besta, chamarizes de corço e de
+  raposa, e os cliques dos menus.
