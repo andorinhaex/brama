@@ -1,8 +1,8 @@
 {
- "version": "1.5.0",
- "sha256": "a40839e4f08910b05b589a16a6c86f547cca78c35ea2856d14dfdd65c6a2fffd",
- "sig": "DiWYV56PHvm79HqT89u7RHd63KNDo3b4njlY16zCRPyLQPexz0d70ZWaCZWn/rrB5d61eHBK+Cf2jiWPk9ICBQ==",
- "notes": "Rádio para a caça em grupo (segura K para falar), 26 conquistas com aviso no jogo e os números da tua carreira no Caderno de caça.",
+ "version": "1.5.1",
+ "sha256": "9c422d3db8ae86b965c0ee7caf12492e6426a02609fbb1d120ad577e59f6785c",
+ "sig": "73+ChoWfnI4PLp5OER+C6Z9XPqUlx6QxIv6BpncNSLt/uMZb7FM79jG7tX+jO0Usr04EFTF2fLw5SthMS0wjCw==",
+ "notes": "Correções: o microfone fecha quando a caça em grupo acaba, mensagens mais claras no rádio, a pontaria conta os alvos e os pratos, e os abates com três tiros entram no total.",
  "minShell": "1.0.0",
- "size": 4101797
+ "size": 4102921
 }

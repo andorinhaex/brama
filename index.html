@@ -2465,7 +2465,7 @@ function pintaAlb(){const L=albumL();$('aln').textContent=L.length?`${L.length} 
 $('alg').onclick=e=>{const b=e.target.closest('button');if(!b)return;const L=albumL();if(b.dataset.g!=null){const f=L[+b.dataset.g];window.bramaPC?.guardaFoto(f.u,f.n).then(n=>{b.textContent=n?'Guardada':'Não deu'});return}if(b.dataset.x!=null){if(b.textContent==='Apagar'){b.textContent='Apagar mesmo?';return}L.splice(+b.dataset.x,1);try{localStorage.bramaFotos=JSON.stringify(L)}catch{}pintaAlb()}else b.closest('figure').classList.toggle('gr')};
 $('relfo').onclick=()=>{const d=relD;fechaEcra();setTimeout(()=>abreFoto(d),0)};$('relemp').onclick=()=>{const p=relD?.colhido?.peca;if(p&&empalha(p)){$('relemp').disabled=true;$('relemp').textContent='Já está na sala dos empalhados'}};$('abres').onclick=abreSala;$('abrea').onclick=abreAlbum;
 /* ---------- Versão de computador: atualizações, ecrã inteiro, passar o progresso ---------- */
-const VERSAO='1.5.0',PCB=window.bramaPC||null;$('vers').textContent='Brama '+VERSAO;addEventListener('pagehide',()=>{if(PF)guarda_()});
+const VERSAO='1.5.1',PCB=window.bramaPC||null;$('vers').textContent='Brama '+VERSAO;addEventListener('pagehide',()=>{if(PF)guarda_()});
 // Esc no programa: solta o rato, fecha o ecrã aberto ou volta à caçada
 window.bramaEsc=()=>{if(document.pointerLockElement){document.exitPointerLock();return}if(S.on){pause();return}if(S.started&&!ecra&&!VT.on&&!$('menu').hidden){play();return}(document.activeElement||document.body).dispatchEvent(new KeyboardEvent('keydown',{code:'Escape',key:'Escape',bubbles:true,cancelable:true}))};
 function codProg(){guarda_();const b=new TextEncoder().encode(JSON.stringify(PF));let s='';for(const c of b)s+=String.fromCharCode(c);return'BRAMA1.'+btoa(s)}
@@ -3015,7 +3015,7 @@ function fazCarreira(){PAP.length=0;if(mapa!=='coruche')return;const y=CAR.y,wd=
 function guardaAlvos(){try{const o={};for(const q of PAP)o[q.d]=q.h.slice(-80);localStorage.bramaAlvos=JSON.stringify(o)}catch{}}
 // um tiro que atravessa o papel: fica o furo, e conta para o grupo da arma
 function alvo2(a,b,bl){for(const q of PAP){if(!(a.x>q.x&&b.x<=q.x))continue;const t=(a.x-q.x)/(a.x-b.x),y=lerp(a.y,b.y,t)-q.cy,z=lerp(a.z,b.z,t)-q.z,u=-z,v=y;if(abs(u)>q.m/2+.15||abs(v)>q.m/2+.15)continue;if(abs(u)>q.m/2||abs(v)>q.m/2)return true;
-  const R_=q.m*.46,rr=hypot(u,v),p=rr>R_?0:min(10,10-floor(rr/(R_/10))),w=guns[bl.shot.w],m=miraDe(w);
+  if(!bl.shot.conta){bl.shot.conta=1;est('acertos')}const R_=q.m*.46,rr=hypot(u,v),p=rr>R_?0:min(10,10-floor(rr/(R_/10))),w=guns[bl.shot.w],m=miraDe(w);
   q.h.push({u,v,r:bl.shot.sg&&bl.shot.ct?.pel>1?.0013:.0039,p,w:w.id,g:m.g,el:m.el,wd:m.wd,D:m.D,o:m.o});if(q.h.length>120)q.h.splice(0,q.h.length-120);alvoTex(q);clearTimeout(q.gT);q.gT=setTimeout(guardaAlvos,800);
   if(q.d===100&&h_r(bl)){const L=q.h.filter(h=>h.w===w.id&&h.g===m.g&&h.r>.002).slice(-3);if(L.length===3){let es=0;for(const a of L)for(const b of L)es=max(es,hypot(a.u-b.u,a.v-b.v));contrato({t:'grupo',es});est('grupo',es*100,'min')}}if(!bl.shot.ja2){bl.shot.ja2=1;tip(p?`Alvo dos ${q.d} m: ${p} ${p===1?'ponto':'pontos'}. Vai à bancada (E) ver o grupo de perto.`:`Alvo dos ${q.d} m: fora dos círculos.`,3)}return true}return false}
 const h_r=bl=>!(bl.shot.sg&&bl.shot.ct?.pel>1);
@@ -3049,7 +3049,7 @@ function pratosStep(dt){if(serie&&mapa==='coruche'){if((serie.t-=dt)<0&&serie.fe
     if(serie.feitos>=serie.n&&!PR.length){const p=serie.part;contrato({t:'pratos',n:p});est('pratos',p);if(p===5)est('pratos5');card('Pratos',`Partiste ${p} de ${serie.n}. ${p===5?'Cinco em cinco: perfeito!':p>=3?'Bom: o segredo é acompanhar o prato e disparar sem parar o movimento.':'Aponta um pouco à frente do prato e não pares a arma quando disparas.'} Para outra série, carrega em E no lançador.`);serie=null}}
   if(pratoG)pratoG.rotation.y+=(-.6-pratoG.rotation.y)*min(1,dt*3);
   for(let i=PR.length-1;i>=0;i--){const p=PR[i],m=p.m;p.v.y-=9.8*dt;p.v.multiplyScalar(exp(-.2*dt));m.position.addScaledVector(p.v,dt);m.rotation.y+=p.w*dt;m.rotation.z=.18;if(m.position.y<ht(m.position.x,m.position.z)+.03){puff(m.position.clone(),6,'#b8a27a',{s:.5,z:.05,u:1});scene.remove(m);PR.splice(i,1)}}}
-function pratoHit(a,b,bl){if(!PR.length)return false;const s=tv1.copy(b).sub(a),L=s.length();if(!L)return false;s.divideScalar(L);for(let i=0;i<PR.length;i++){const p=PR[i],c=tv2.copy(p.m.position).sub(a),k=clamp(c.dot(s),0,L);if(c.addScaledVector(s,-k).length()<.085){const q=p.m.position.clone();puff(q,16,'#e8642c',{s:.7,z:.035,u:2.5,g:5});puff(q,8,'#3a2a20',{s:.9,z:.02,u:1.5,g:5});snd.click(0,3600,.5);snd.click(.01,2400,.35);scene.remove(p.m);PR.splice(i,1);if(serie)serie.part++;tip('Partido!',1.2);return true}}return false}
+function pratoHit(a,b,bl){if(!PR.length)return false;const s=tv1.copy(b).sub(a),L=s.length();if(!L)return false;s.divideScalar(L);for(let i=0;i<PR.length;i++){const p=PR[i],c=tv2.copy(p.m.position).sub(a),k=clamp(c.dot(s),0,L);if(c.addScaledVector(s,-k).length()<.085){const q=p.m.position.clone();puff(q,16,'#e8642c',{s:.7,z:.035,u:2.5,g:5});puff(q,8,'#3a2a20',{s:.9,z:.02,u:1.5,g:5});snd.click(0,3600,.5);snd.click(.01,2400,.35);scene.remove(p.m);PR.splice(i,1);if(serie)serie.part++;if(!bl.shot.conta){bl.shot.conta=1;est('acertos')}tip('Partido!',1.2);return true}}return false}
 function limpaPratos(){for(const p of PR)scene.remove(p.m);PR.length=0;serie=null}
 
 /* ---- acabamentos: a madeira e o metal de cada arma ---- */
@@ -3257,7 +3257,15 @@ const RAD={str:null,src:null,proc:null,fala:0,seq:0,buf:[],rx:new Map,pede:0,fal
 const ulawE=s=>{const B=0x84,C=32635;let x=clamp(round(s*32767),-32768,32767),sg=(x>>8)&0x80;if(sg)x=-x;if(x>C)x=C;x+=B;let e=7;for(let m=0x4000;(x&m)===0&&e>0;e--,m>>=1);const mt=(x>>(e+3))&0x0f;return~(sg|(e<<4)|mt)&0xff};
 const ULAW=new Float32Array(256);for(let i=0;i<256;i++){const u=~i&0xff,sg=u&0x80,e=(u>>4)&7,mt=u&0x0f;let x=((mt<<3)+0x84)<<e;x-=0x84;ULAW[i]=(sg?-x:x)/32768}
 const b64e=a=>{let s='';for(let i=0;i<a.length;i+=4096)s+=String.fromCharCode.apply(null,a.subarray(i,i+4096));return btoa(s)},b64d=s=>{const t=atob(s),a=new Uint8Array(t.length);for(let i=0;i<t.length;i++)a[i]=t.charCodeAt(i);return a};
-async function radioMic(){if(RAD.str)return true;if(RAD.pede)return false;RAD.pede=1;try{RAD.str=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}})}catch(e){RAD.pede=0;tip(window.bramaPC?'O rádio não conseguiu usar o microfone. Vê se está ligado e se o Windows deixa o Castrum usá-lo (Definições, Privacidade, Microfone).':'Para falar pelo rádio, joga pelo Castrum e deixa-o usar o microfone.',7);return false}
+// o Castrum antes da 1.2.0 não deixa o jogo usar o microfone: diz isso, em vez de mandar ver o Windows
+function castrumV(){const m=/Castrum\/(\d+)\.(\d+)/i.exec(navigator.userAgent);return m?+m[1]*100+ +m[2]:0}
+function radioErro(e){if(!window.bramaPC)return 'Para falar pelo rádio, joga pelo Castrum e deixa-o usar o microfone.';
+  if(castrumV()&&castrumV()<102)return 'Para falar pelo rádio precisas do Castrum 1.2.0. No Castrum, carrega no aviso «Saiu o Castrum 1.2.0» para ires buscar o instalador.';
+  if(e&&(e.name==='NotFoundError'||e.name==='OverconstrainedError'))return 'Não encontrei nenhum microfone ligado ao computador.';
+  return 'O rádio não conseguiu usar o microfone. Vê se está ligado e se o Windows deixa o Castrum usá-lo (Definições, Privacidade, Microfone).'}
+// quando a caça em grupo acaba, o microfone fecha (o Windows deixa de mostrar que está a ser usado)
+function radioFecha(){if(!RAD.str)return;radioLarga();try{RAD.proc.onaudioprocess=null;RAD.src.disconnect();RAD.proc.disconnect()}catch{}for(const t of RAD.str.getTracks())t.stop();RAD.str=RAD.src=RAD.proc=null;RAD.buf.length=0}
+async function radioMic(){if(RAD.str)return true;if(RAD.pede)return false;RAD.pede=1;try{RAD.str=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}})}catch(e){RAD.pede=0;tip(radioErro(e),8);return false}
   RAD.pede=0;snd.init();RAD.src=AC.createMediaStreamSource(RAD.str);RAD.proc=AC.createScriptProcessor(2048,1,1);const z=AC.createGain();z.gain.value=0;RAD.src.connect(RAD.proc);RAD.proc.connect(z).connect(AC.destination);
   let acc=0;RAD.proc.onaudioprocess=e=>{if(!RAD.fala)return;const x=e.inputBuffer.getChannelData(0),r=AC.sampleRate/RAD_SR;for(;acc<x.length;acc+=r){const i=acc|0;RAD.buf.push(ulawE(x[i]*1.6))}acc-=x.length;if(RAD.buf.length>=960)radioEnvia()};return true}
 function radioEnvia(fim){const a=Uint8Array.from(RAD.buf);RAD.buf.length=0;if(!a.length&&!fim)return;MJ.manda({t:'rv',s:RAD.seq++,d:b64e(a),n:MJ.meuNome(),f:fim?1:0,i:MJ.host?0:undefined})}
@@ -3269,7 +3277,7 @@ function radioLarga(){if(!RAD.fala)return;RAD.fala=0;radioEnvia(1);squelch(.09,3
 function radioCanal(id){let c=RAD.rx.get(id);if(c)return c;snd.init();const hp=AC.createBiquadFilter(),lp=AC.createBiquadFilter(),ds=AC.createWaveShaper(),g=AC.createGain(),ng=AC.createGain(),nf=AC.createBiquadFilter();hp.type='highpass';hp.frequency.value=380;lp.type='lowpass';lp.frequency.value=3100;
   const k=new Float32Array(256);for(let i=0;i<256;i++){const x=i/128-1;k[i]=Math.tanh(x*2.2)/Math.tanh(2.2)}ds.curve=k;g.gain.value=1.1;hp.connect(lp).connect(ds).connect(g).connect(master);nf.type='bandpass';nf.frequency.value=2200;nf.Q.value=.5;ng.gain.value=0;nf.connect(ng).connect(master);
   const ns=AC.createBufferSource();ns.buffer=nb;ns.loop=true;ns.connect(nf);ns.start();c={hp,ng,t:0,ativo:0,nome:'',vis:0};RAD.rx.set(id,c);return c}
-function radioRecebe(de,m){if(MJ.host){for(const [id] of MJ.jog)if(id!==de)MJ.net.send(id,JSON.stringify({...m,i:de}))}
+function radioRecebe(de,m){if(typeof m.d!=='string'||m.d.length>12000)return;if(MJ.host){for(const [id] of MJ.jog)if(id!==de)MJ.net.send(id,JSON.stringify({...m,i:de}))}
   if(!comigo('radio'))return;const id=MJ.host?de:mjN(m.i,-1),c=radioCanal(id),t=AC.currentTime,a=typeof m.d==='string'&&m.d.length<12000?b64d(m.d):new Uint8Array(0);c.nome=mjT(m.n,18)||'Caçador';
   if(!c.ativo){c.ativo=1;c.t=t+.12;squelch(.1,1800);c.ng.gain.setTargetAtTime(.012,t,.03)}
   if(a.length){const b=AC.createBuffer(1,a.length,RAD_SR),ch=b.getChannelData(0);for(let i=0;i<a.length;i++)ch[i]=ULAW[a[i]];const s=AC.createBufferSource();s.buffer=b;s.connect(c.hp);if(c.t<t)c.t=t+.08;s.start(c.t);c.t+=b.duration}
@@ -3281,11 +3289,11 @@ addEventListener('keydown',e=>{if(e.code==='KeyK'&&!e.repeat&&S.on&&!e.ctrlKey&&
 /* ---- números da carreira ---- */
 const EST=()=>PF.est||={};
 function est(k,v=1,modo){const E=EST();if(modo==='max')E[k]=max(E[k]||0,v);else if(modo==='min')E[k]=E[k]?min(E[k],v):v;else E[k]=(E[k]||0)+v;clearTimeout(est.t);est.t=setTimeout(()=>{guarda_();verConquistas()},600)}
-let estP=null,estT=0;function estStep(dt){if(!S.on)return;estT+=dt;if(estT>30){est('seg',estT);estT=0}const p=player;if(estP&&!player.up){const d=hypot(p.x-estP[0],p.z-estP[1]);if(d<6*dt+.5&&d>0)est.passos=(est.passos||0)+d;if((est.passos||0)>50){est('m',est.passos);est.passos=0}}estP=[p.x,p.z]}
+let estP=null,estT=0;function estStep(dt){if(RAD.str&&!MJ.on)radioFecha();if(!S.on)return;estT+=dt;if(estT>30){est('seg',estT);estT=0}const p=player;if(estP&&!player.up){const d=hypot(p.x-estP[0],p.z-estP[1]);if(d<6*dt+.5&&d>0)est.passos=(est.passos||0)+d;if((est.passos||0)>50){est('m',est.passos);est.passos=0}}estP=[p.x,p.z]}
 
 /* ---- conquistas: as mesmas no jogo e no Castrum ---- */
 function marcasCq(){const p=PF,tr=Object.values(p.trof||{}),pe=[...(p.pecas||[]),...(p.emp||[])],ab=p.ab||{},E=p.est||{},esp=new Set([...Object.keys(p.trof||{}),...pe.map(x=>String(x.vid).split('_')[0])]),todas=[...tr,...pe];
-  const abates=(ab.limpo||0)+(ab.falhas||0)+(ab.dois||0);
+  const abates=(ab.limpo||0)+(ab.falhas||0)+(ab.dois||0)+(ab.nao||0);
   return{especies:esp.size,limpos:ab.limpo||0,raros:new Set(todas.map(x=>String(x.vid)).filter(v=>v.includes('_'))).size,dist:max(0,...todas.map(x=>x.dist||0)),voo:tr.filter(x=>x.ar).length,emp:(p.emp||[]).length,veado:esp.has('veado')?1:0,mapas:new Set(todas.map(x=>x.mapa).filter(Boolean)).size,
     abates,tiros:E.tiros||0,acertos:E.acertos||0,precisao:E.tiros>=10?round(100*(E.acertos||0)/E.tiros):0,km:round((E.m||0)/100)/10,horas:round((E.seg||0)/360)/10,contratos:E.contratos||0,sinais:E.sinais||0,fotos:E.fotos||0,noites:E.noites||0,pratos5:E.pratos5||0,pratos:E.pratos||0,grupo:E.grupo?round(E.grupo*10)/10:0,grupo3:E.grupo&&E.grupo<=3?1:0,javaliNoite:E.javaliNoite||0,bancada:E.bancada||0,emGrupo:E.emGrupo||0,radio:E.radio||0,diamante:pe.filter(x=>x.g===3).length}}
 const CONQ=[
@@ -3294,13 +3302,13 @@ const CONQ=[
  ['emp','emp',1,'Primeiro empalhado','Guarda uma peça na sala'],['sala','emp',6,'Sala composta','Tem seis peças empalhadas'],['meio','especies',8,'Caderno a meio','Abate oito espécies diferentes'],['parede','especies',16,'Parede cheia','Um troféu de cada espécie'],
  ['rastos','sinais',10,'Bom rastreador','Lê dez sinais no terreno'],['camaras','fotos',5,'Olho na mata','Cinco fotografias nas câmaras de trilho'],['lua','javaliNoite',1,'Espera à lua','Abate um javali de noite'],['bancada','bancada',1,'Lá de cima','Abate um animal da bancada de árvore'],
  ['pratos','pratos5',1,'Cinco em cinco','Parte os cinco pratos de uma série'],['grupo3','grupo3',1,'Agrupamento','Três tiros num círculo de 3 cm, aos 100 metros'],['contrato','contratos',1,'Contratado','Cumpre um contrato da associação'],['socio','contratos',10,'Sócio da casa','Cumpre dez contratos da associação'],
- ['cabana','noites',1,'Noite na cabana','Dorme uma noite na cabana'],['pernas','km',50,'Pernas de caçador','Anda 50 quilómetros a caçar','km'],['cem','abates',100,'Cem peças','Traz cem peças para o caderno'],['diamante','diamante',1,'Diamante','Traz um troféu de diamante'],
+ ['cabana','noites',1,'Noite na cabana','Dorme uma noite na cabana'],['pernas','km',50,'Pernas de caçador','Anda 50 quilómetros a caçar','km'],['cem','abates',100,'Cem animais','Abate cem animais'],['diamante','diamante',1,'Diamante','Traz um troféu de diamante'],
  ['grupo','emGrupo',1,'Em grupo','Abate um animal na caça em grupo'],['radio','radio',1,'Escuto','Fala com o grupo pelo rádio']].map(([id,k,meta,n,d,u])=>({id,k,meta,n,d,u}));
 function verConquistas(avisa=1){const m=marcasCq(),G=(PF.conq||={});PF.cq=m;let n=0;for(const c of CONQ)if(!G[c.id]&&(m[c.k]||0)>=c.meta){G[c.id]=Date.now();n++;if(avisa&&S.on)setTimeout(()=>{$('conqa').innerHTML=`<b>Conquista</b>${c.n}<small>${c.d}</small>`;$('conqa').hidden=false;$('conqa').classList.remove('sai');void $('conqa').offsetWidth;$('conqa').classList.add('sai');snd.click(0,1600,.35);snd.click(.12,2200,.3)},n*1600)}if(n)guarda_();return m}
 function pintaConq(){const m=verConquistas(0),G=PF.conq||{},feitas=CONQ.filter(c=>G[c.id]).length;
   $('cqn').textContent=`${feitas} de ${CONQ.length} conquistas`;
   $('cql').innerHTML=CONQ.map(c=>{const v=m[c.k]||0,ok=!!G[c.id];return`<li class="${ok?'ok':''}"><b>${c.n}</b><span>${c.d}</span>${ok?`<small>${dataTxt(new Date(G[c.id]))}</small>`:`<i style="--p:${min(100,v/c.meta*100)}%"></i><small>${c.u==='km'?v.toFixed(1).replace('.',','):round(v)} de ${c.meta}${c.u?' '+c.u:''}</small>`}</li>`}).join('');
-  const L=[['Peças trazidas',m.abates],['Abates limpos',m.limpos],['Espécies diferentes',m.especies],['Tiros dados',m.tiros],['Pontaria',m.tiros>=10?m.precisao+'%':'—'],['Tiro mais longo',m.dist+' m'],['Quilómetros a caçar',m.km.toFixed(1).replace('.',',')+' km'],['Horas no campo',m.horas.toFixed(1).replace('.',',')+' h'],['Contratos cumpridos',m.contratos],['Sinais lidos',m.sinais],['Fotografias das câmaras',m.fotos],['Melhor grupo aos 100 m',m.grupo?String(m.grupo).replace('.',',')+' cm':'—'],['Pratos partidos',m.pratos]];
+  const L=[['Animais abatidos',m.abates],['Abates limpos',m.limpos],['Espécies diferentes',m.especies],['Tiros dados',m.tiros],['Pontaria',m.tiros>=10?m.precisao+'%':'—'],['Tiro mais longo',m.dist+' m'],['Quilómetros a caçar',m.km.toFixed(1).replace('.',',')+' km'],['Horas no campo',m.horas.toFixed(1).replace('.',',')+' h'],['Contratos cumpridos',m.contratos],['Sinais lidos',m.sinais],['Fotografias das câmaras',m.fotos],['Melhor grupo aos 100 m',m.grupo?String(m.grupo).replace('.',',')+' cm':'—'],['Pratos partidos',m.pratos]];
   $('cqe').innerHTML=L.map(([a,b])=>`<div><span>${a}</span><b>${b}</b></div>`).join('')}
 
 OBJ.radio=()=>{const G=new T.Group,c=new T.MeshStandardMaterial({color:'#2b2d2a',roughness:.55}),am=new T.MeshStandardMaterial({color:'#e0a21b',roughness:.5}),ec=new T.MeshStandardMaterial({color:'#8fb08a',emissive:'#2e4a2a',roughness:.3}),add=(g,m,x,y,z)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);G.add(o);return o};
@@ -3308,7 +3316,7 @@ OBJ.radio=()=>{const G=new T.Group,c=new T.MeshStandardMaterial({color:'#2b2d2a'
   add(new T.CylinderGeometry(.006,.008,.09,8),c,.018,.11,0);add(new T.CylinderGeometry(.008,.008,.012,10),am,-.016,.071,0);add(new T.BoxGeometry(.006,.03,.016),am,-.034,.02,0);return G};
 $('bconq').onclick=()=>{painel('pconq');pintaConq();$('pconq').querySelector('.volta')?.focus({preventScroll:true})};PAI.pconq='pcad';BOTAO.pconq='bconq';
 setTimeout(()=>{try{verConquistas(0);guarda_()}catch(e){console.warn(e)}},2500);
-window.bramaE3d={radioMic,radioCarrega,radioLarga,comigo_:i=>comigo(i),keys_:()=>keys,RAD,est,marcasCq,verConquistas,pintaConq,radioRecebe,radioEnvia,CONQ,ulawE,ULAW};
+window.bramaE3d={radioFecha,castrumV,radioErro,radioMic,radioCarrega,radioLarga,comigo_:i=>comigo(i),keys_:()=>keys,RAD,est,marcasCq,verConquistas,pintaConq,radioRecebe,radioEnvia,CONQ,ulawE,ULAW};
 /* ---------- Arranque ---------- */
 let mapa='';
 function loadMap(id){

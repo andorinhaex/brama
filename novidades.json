@@ -1,5 +1,12 @@
 [
  {
+  "version": "1.5.1",
+  "date": "2026-12-27",
+  "title": "Correções no rádio e nos números",
+  "resumo": "O microfone passa a fechar quando a caça em grupo acaba. Se o rádio não conseguir falar, o jogo diz-te porquê: se precisas do Castrum 1.2.0 ou se não há microfone ligado. Na carreira de tiro, os alvos e os pratos contam para a pontaria, e os animais abatidos com três tiros ou mais entram no total e na conquista Cem animais.",
+  "fotos": []
+ },
+ {
   "version": "1.5.0",
   "date": "2026-12-27",
   "title": "Rádio, conquistas e carreira",
