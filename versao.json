@@ -1,8 +1,8 @@
 {
- "version": "1.1.1",
- "sha256": "86b8d02d48660b9d68bf135ceb0793552cc22e1696ba6d1b9d677631ad27beb3",
- "sig": "OAz8WfUxdX+phrX0iKrF9aRGBBSLdnKebalUxcIeNRqT9qeR7c49FsETubaIdEBwYHdSxddiPB6PMKvMQEI4DQ==",
- "notes": "Menu principal arrumado: Jogar (caçar sozinho, em grupo e o tutorial), Mochila e armas, Revista, Caderno de caça (troféus e animais) e Definições (gráficos, rato e teclas).",
+ "version": "1.2.0",
+ "sha256": "d4be5a0bd6957bb212fb6fbdd9407fd9a0f84d3f2206be424def6c6210ba34e4",
+ "sig": "DtrOo6OhceJXKSQ5igTAv4Z2IzGnqiXmuJFXARpbbIasQZBQF716bv3Hn9UzfIxT9uGBx0AsdzERX1w6l3lkCw==",
+ "notes": "Sinais no terreno (pegadas por espécie e idade, excrementos, árvores raspadas, terra revolvida), três câmaras de trilho que ficam de uma caçada para a outra, bancada de árvore, fases da lua, trovoada, geada, vento forte e sons ao longe.",
  "minShell": "1.0.0",
- "size": 3792242
+ "size": 4032692
 }

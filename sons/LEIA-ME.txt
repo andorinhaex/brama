@@ -92,3 +92,15 @@ ANIMALIA — mod do Minetest, Copyright (c) 2022 ElCeejo
 AINDA FEITOS POR CÓDIGO (não encontrei gravações livres que servissem):
   raposa, coelho e lebre, narceja, galinhola, besta, chamarizes de corço e de
   raposa, e os cliques dos menus.
+
+AMBIENTE AO LONGE (versão 1.2.0):
+  Sinos da aldeia: "church_bells_01", de Jonathan Shaw (InspectorJ),
+    freesound.org, licença CC BY 3.0 (creativecommons.org/licenses/by/3.0).
+  Trovões: "thunder_01" de bajko (CC0), "thunder_02" de Josh74000MC (CC0) e
+    o trovão do pacote "100 CC0 SFX 2" (CC0), todos em opengameart.org.
+  Cães das quintas: pacote "80 CC0 creature SFX" (CC0), opengameart.org.
+  Chocalhos do gado: sino pequeno do pacote "100 CC0 SFX" (CC0), tocado mais
+    agudo e mais baixo, em sequência.
+  Ovelha: "sheep_baa" de mikewest (CC0), opengameart.org.
+  Tiros de outros caçadores ao longe: Free Firearm Sound Library (CC0).
+  A motosserra ao longe é feita por código.
