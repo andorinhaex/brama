@@ -5,7 +5,26 @@
   "title": "Rastos, câmaras e bancada",
   "resumo": "O terreno passou a contar o que por ali passou. Há pegadas diferentes para cada animal, que envelhecem com as horas, e também excrementos, árvores raspadas por veados, gamos e corços e terra revolvida pelos javalis. Com E examinas cada sinal e, numa pegada, as seguintes do rasto ficam marcadas a amarelo durante uns segundos. Podes ter até três câmaras de trilho, que ficam no sítio entre caçadas e, quando voltas, mostram o que passou de noite, com a data, a hora, a temperatura e a lua. A bancada de árvore prende-se a um pinheiro e põe-te a três metros e meio. A lua tem a fase verdadeira, e com lua cheia vê-se melhor; a lanterna, se apanhar um animal no foco, denuncia-te. Há trovoada, geada com o bafo à vista e vento calmo ou forte, e ao longe ouvem-se os sinos da aldeia, cães, tiros de outros caçadores, chocalhos e motosserras.",
   "fotos": [
-   "novidades/1.2.0.jpg"
+   {
+    "titulo": "Pegadas de corço, com as seguintes do rasto a amarelo",
+    "agora": "pegadas.jpg"
+   },
+   {
+    "titulo": "Fotografia noturna da câmara de trilho",
+    "agora": "camara.jpg"
+   },
+   {
+    "titulo": "Bancada presa ao pinheiro",
+    "agora": "bancada.jpg"
+   },
+   {
+    "titulo": "Geada de madrugada",
+    "agora": "geada.jpg"
+   },
+   {
+    "titulo": "Noite de lua quase cheia",
+    "agora": "lua.jpg"
+   }
   ]
  },
  {
