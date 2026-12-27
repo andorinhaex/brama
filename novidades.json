@@ -1,5 +1,25 @@
 [
  {
+  "version": "1.6.0",
+  "date": "2026-12-27",
+  "title": "O Alentejo",
+  "resumo": "Há um terceiro mapa: a Herdade do Monte Branco, na planície alentejana. Tem montado de azinho, olival velho, searas ceifadas com fardos, muros de pedra solta, uma albufeira com patos, a ribeira, o monte caiado, um moinho e uma ermida. Caçam-se veados, javalis, lebres, coelhos, perdizes, tordos e patos. O jogo também ficou mais leve: o chão longe tem menos pormenor e as sombras só se redesenham quando alguma coisa se mexe. O menu mostra logo as fotografias e já não tem chuva por cima, e o mapa de papel (tecla N) voltou a abrir.",
+  "fotos": [
+   {
+    "titulo": "A herdade vista do moinho",
+    "agora": "alentejo.jpg"
+   },
+   {
+    "titulo": "O Monte Branco",
+    "agora": "monte.jpg"
+   },
+   {
+    "titulo": "O moinho no cerro",
+    "agora": "moinho.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.5.1",
   "date": "2026-12-27",
   "title": "Correções no rádio e nos números",

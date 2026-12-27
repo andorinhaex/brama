@@ -1,8 +1,8 @@
 {
- "version": "1.5.1",
- "sha256": "9c422d3db8ae86b965c0ee7caf12492e6426a02609fbb1d120ad577e59f6785c",
- "sig": "73+ChoWfnI4PLp5OER+C6Z9XPqUlx6QxIv6BpncNSLt/uMZb7FM79jG7tX+jO0Usr04EFTF2fLw5SthMS0wjCw==",
- "notes": "Correções: o microfone fecha quando a caça em grupo acaba, mensagens mais claras no rádio, a pontaria conta os alvos e os pratos, e os abates com três tiros entram no total.",
+ "version": "1.6.0",
+ "sha256": "add06d56c96d4b098a94c3be4a510d75414c9a569161323e47a686e1beadfb4a",
+ "sig": "qzVfZCm/g3zC4jW+zho6TdJKfR8ugK0OvS4ujoaUCZhICSp6sxR85RwU5yyOmY/AwFy8Ahsr16K/0sLno91WCg==",
+ "notes": "Mapa novo: uma herdade no Alentejo. O jogo está mais leve, o menu mostra logo as fotografias, sem chuva, e o mapa de papel (N) volta a abrir.",
  "minShell": "1.0.0",
- "size": 4102921
+ "size": 4205443
 }
