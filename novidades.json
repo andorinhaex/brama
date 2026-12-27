@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.5.0",
+  "date": "2026-12-27",
+  "title": "Rádio, conquistas e carreira",
+  "resumo": "Na caça em grupo já podes falar com os outros pelo rádio: compra-o na revista, leva-o na mochila e segura a tecla K. Há agora 26 conquistas, com aviso no jogo quando ganhas uma, e o Caderno de caça mostra os números da tua carreira, como a pontaria, os quilómetros e o tiro mais longo. Para usares o rádio precisas do Castrum 1.2.0.",
+  "fotos": [
+   {
+    "titulo": "Rádio e conquistas",
+    "agora": "radio.jpg"
+   },
+   {
+    "titulo": "Conquistas e números",
+    "agora": "conquistas.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.4.1",
   "date": "2026-12-27",
   "title": "Correção do mapa",

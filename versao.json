@@ -1,8 +1,8 @@
 {
- "version": "1.4.1",
- "sha256": "7e626024ec55cf12f43ed931647ecfbd03d9ab0a6e21681a965fb900fb29975f",
- "sig": "+ToakCn1wDVECpd87PtyemP36BPTKLOkR4R8C/im3Bn1D/kdyW7GnUHvWJVxxfcggUtpUjaLFoOK+dJPbP1kAA==",
- "notes": "Corrigida a tecla N: volta a abrir o mapa de papel no campo, em vez do mapa das caçadas da cabana.",
+ "version": "1.5.0",
+ "sha256": "a40839e4f08910b05b589a16a6c86f547cca78c35ea2856d14dfdd65c6a2fffd",
+ "sig": "DiWYV56PHvm79HqT89u7RHd63KNDo3b4njlY16zCRPyLQPexz0d70ZWaCZWn/rrB5d61eHBK+Cf2jiWPk9ICBQ==",
+ "notes": "Rádio para a caça em grupo (segura K para falar), 26 conquistas com aviso no jogo e os números da tua carreira no Caderno de caça.",
  "minShell": "1.0.0",
- "size": 4086849
+ "size": 4101797
 }
