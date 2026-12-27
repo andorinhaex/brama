@@ -1,5 +1,37 @@
 [
  {
+  "version": "1.4.0",
+  "date": "2026-12-27",
+  "title": "A cabana de caça",
+  "resumo": "Em cada mapa há agora uma cabana de caça: na Lousã, de xisto e ardósia; em Coruche, caiada, de telha e com a barra azul. Lá dentro há lareira com lume a crepitar, cama, mesa, armeiro e quadro de cortiça. Na cama escolhes até quando dormes: o tempo passa, ficas curado, os rastos envelhecem e as câmaras de trilho fotografam o que passar de noite. No quadro estão os contratos da semana da associação de caçadores, pagos assim que os cumpres. Na parede ficam os teus três troféus de caça maior mais recentes, montados com chapa de latão, e um mapa das caçadas com uma cruz em cada sítio onde trouxeste uma peça. Também foram corrigidos o fumo das chaminés que se acumulava ao trocar de mapa, os animais que atravessavam paredes tortas e o relógio, que agora começa na hora escolhida em cada caçada.",
+  "fotos": [
+   {
+    "titulo": "A cabana na Serra da Lousã",
+    "agora": "lousa.jpg"
+   },
+   {
+    "titulo": "A cabana em Coruche",
+    "agora": "coruche.jpg"
+   },
+   {
+    "titulo": "Lareira, mesa e cama",
+    "agora": "lareira.jpg"
+   },
+   {
+    "titulo": "Os teus troféus na parede",
+    "agora": "trofeus.jpg"
+   },
+   {
+    "titulo": "Contratos da associação",
+    "agora": "contratos.jpg"
+   },
+   {
+    "titulo": "Mapa das caçadas",
+    "agora": "mapa.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.3.0",
   "date": "2026-12-27",
   "title": "Carreira de tiro e regulação da mira",

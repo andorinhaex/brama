@@ -1,8 +1,8 @@
 {
- "version": "1.3.0",
- "sha256": "4b485afdede9ed10c7f0188f7290bc5749ce2891d06955961c60113c1d982828",
- "sig": "/s8xvoPXIzkxcdWwo2bTcSXRHQPw8YAWZfMe4H3rvU0fI5HNAQAvjN45xKFlryM/ChuxexshWb/lI0tCCu4NDg==",
- "notes": "Carreira de tiro em Coruche com alvos a 50, 100 e 200 m, regulação da mira aos cliques, balística com queda da bala e vento, lançador de pratos, sujidade que espalha os tiros e acabamentos para as armas.",
+ "version": "1.4.0",
+ "sha256": "014dc0a06c76edef7587225486cf59adf0e7958c34220e517a857f235d2967e3",
+ "sig": "rlyFbfv4RRknAOts4d61gbXW5y6h6yEroRKb4Eldc0moiaJ1CWJtEqpeuTFNYN+m9arf30GyqC7PbdM2/F6HBg==",
+ "notes": "Cabana de caça na Lousã e em Coruche, com lareira, cama para passar o tempo, contratos da associação, mapa das caçadas e parede dos troféus. Corrigido o fumo das chaminés que se acumulava ao trocar de mapa, os animais que atravessavam paredes tortas e o relógio que contava as caçadas anteriores.",
  "minShell": "1.0.0",
- "size": 4055780
+ "size": 4086843
 }
