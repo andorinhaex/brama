@@ -1,8 +1,8 @@
 {
- "version": "1.4.0",
- "sha256": "014dc0a06c76edef7587225486cf59adf0e7958c34220e517a857f235d2967e3",
- "sig": "rlyFbfv4RRknAOts4d61gbXW5y6h6yEroRKb4Eldc0moiaJ1CWJtEqpeuTFNYN+m9arf30GyqC7PbdM2/F6HBg==",
- "notes": "Cabana de caça na Lousã e em Coruche, com lareira, cama para passar o tempo, contratos da associação, mapa das caçadas e parede dos troféus. Corrigido o fumo das chaminés que se acumulava ao trocar de mapa, os animais que atravessavam paredes tortas e o relógio que contava as caçadas anteriores.",
+ "version": "1.4.1",
+ "sha256": "7e626024ec55cf12f43ed931647ecfbd03d9ab0a6e21681a965fb900fb29975f",
+ "sig": "+ToakCn1wDVECpd87PtyemP36BPTKLOkR4R8C/im3Bn1D/kdyW7GnUHvWJVxxfcggUtpUjaLFoOK+dJPbP1kAA==",
+ "notes": "Corrigida a tecla N: volta a abrir o mapa de papel no campo, em vez do mapa das caçadas da cabana.",
  "minShell": "1.0.0",
- "size": 4086843
+ "size": 4086849
 }

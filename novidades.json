@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.4.1",
+  "date": "2026-12-27",
+  "title": "Correção do mapa",
+  "resumo": "Na 1.4.0, a tecla N passou a abrir o mapa das caçadas da cabana em vez do mapa de papel que levas no campo, e o mapa podia falhar quando o tinhas na mão. Ficou corrigido: a N volta a abrir o teu mapa e o mapa das caçadas continua na parede da cabana.",
+  "fotos": [
+   {
+    "titulo": "Mapa das caçadas",
+    "agora": "mapa.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.4.0",
   "date": "2026-12-27",
   "title": "A cabana de caça",
