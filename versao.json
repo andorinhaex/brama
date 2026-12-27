@@ -1,8 +1,8 @@
 {
- "version": "1.2.0",
- "sha256": "d4be5a0bd6957bb212fb6fbdd9407fd9a0f84d3f2206be424def6c6210ba34e4",
- "sig": "DtrOo6OhceJXKSQ5igTAv4Z2IzGnqiXmuJFXARpbbIasQZBQF716bv3Hn9UzfIxT9uGBx0AsdzERX1w6l3lkCw==",
- "notes": "Sinais no terreno (pegadas por espécie e idade, excrementos, árvores raspadas, terra revolvida), três câmaras de trilho que ficam de uma caçada para a outra, bancada de árvore, fases da lua, trovoada, geada, vento forte e sons ao longe.",
+ "version": "1.3.0",
+ "sha256": "4b485afdede9ed10c7f0188f7290bc5749ce2891d06955961c60113c1d982828",
+ "sig": "/s8xvoPXIzkxcdWwo2bTcSXRHQPw8YAWZfMe4H3rvU0fI5HNAQAvjN45xKFlryM/ChuxexshWb/lI0tCCu4NDg==",
+ "notes": "Carreira de tiro em Coruche com alvos a 50, 100 e 200 m, regulação da mira aos cliques, balística com queda da bala e vento, lançador de pratos, sujidade que espalha os tiros e acabamentos para as armas.",
  "minShell": "1.0.0",
- "size": 4032692
+ "size": 4055780
 }

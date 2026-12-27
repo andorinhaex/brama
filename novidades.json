@@ -1,5 +1,33 @@
 [
  {
+  "version": "1.3.0",
+  "date": "2026-12-27",
+  "title": "Carreira de tiro e regulação da mira",
+  "resumo": "Em Coruche há agora uma carreira de tiro com alvos de papel a 50, 100 e 200 metros e uma bancada coberta com saco de areia, onde a arma quase não mexe. Com E na bancada vês os alvos de perto, onde está o centro do grupo, o tamanho dele e quantos cliques tens de dar na mira, e para que lado. Uma mira nova vem desalinhada e tens de a regular antes de caçar. As balas passaram a ter a velocidade verdadeira, perdem força com o ar, caem com a distância e são empurradas pelo vento de lado, que o ecrã mostra agora em km/h. Ao lado há um lançador que atira séries de cinco pratos para treinares com a caçadeira. Uma arma suja passa também a espalhar mais os tiros. No Armário podes mudar o acabamento da coronha e do metal de cada arma. As carabinas ficaram mais certeiras e, na bancada de árvore, a arma mexe menos.",
+  "fotos": [
+   {
+    "titulo": "Bancada coberta da carreira de tiro",
+    "agora": "bancada.jpg"
+   },
+   {
+    "titulo": "O alvo dos 100 m pela luneta",
+    "agora": "luneta.jpg"
+   },
+   {
+    "titulo": "Os cliques da mira e os grupos nos alvos",
+    "agora": "regulacao.jpg"
+   },
+   {
+    "titulo": "Pratos com a caçadeira",
+    "agora": "pratos.jpg"
+   },
+   {
+    "titulo": "Coronha camuflada e metal verde-oliva",
+    "agora": "acabamento.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.2.0",
   "date": "2026-12-27",
   "title": "Rastos, câmaras e bancada",
